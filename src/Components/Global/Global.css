@@ -1,0 +1,122 @@
+.global {
+    margin-bottom: 150px;
+}
+
+.global__img {
+    width: 1900px;
+    height: 500px;
+    object-fit: cover;
+    object-position: center; 
+}
+
+.global__container {
+    position: relative;
+    max-width: 1200px;
+    margin-top: -150px;
+    background-color: #fff;
+}
+
+.global__blog {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 100px;
+}
+
+.global__blog-info {
+    margin: 40px 0 0 40px;
+    width: 500px;
+}
+
+.global__title {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-wrap: balance;
+    margin-bottom: 20px;
+}
+
+.global__text {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.global__box {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.global__box-span {
+    position: relative;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.span__global-box {
+    top: 50%;
+    left: 50%;
+    background: linear-gradient(94.06deg, #fd0000db -1.21%, #ff0000 58.66%, #9b0000 116.84%);
+}
+
+.global__text-time,
+.global__text-cost {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 100%;
+}
+
+.global__blog-img {
+    margin: 40px;
+    width: 500px;
+}
+
+.global__blog-img-small {
+    position: relative;
+    width: 250px;
+    height: 180px;
+    border: 20px solid #fff;
+    margin-top: -140px;
+    margin-left: -70px;
+}
+
+.global__stat {
+    max-width: 1000px;
+    display: flex;
+    gap: 100px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.global__stat span{
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(94.06deg, #fd0000db -1.21%, #ff0000 58.66%, #9b0000 116.84%);
+}
+
+.stat__box {
+    width: 400px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    text-align: center;
+}
+
+.stat__num {
+    font-weight: 600;
+    font-size: 50px;
+    letter-spacing: 0%;
+}
+
+.stat__box:first-child {
+    border-right: 1px solid #434343;
+}
+

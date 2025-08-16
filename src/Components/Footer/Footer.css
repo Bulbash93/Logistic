@@ -1,0 +1,32 @@
+.footer {
+    display: flex;
+    background-color: #091242;
+    color: #fff;
+    margin: 0 auto;
+
+}
+
+.footer__container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.footer__container-contacts {
+    display: flex;
+    background-color: #091242;
+    
+}
+
+.footer__contacts-box {
+    width: 1440px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__contacts {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+}
+
